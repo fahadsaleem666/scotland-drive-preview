@@ -36,14 +36,39 @@
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:image" content="https://edinburghdrive.com/og.jpg?v=edinburgh-drive" />
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){window.dataLayer.push(arguments);}
+      window.gtag = gtag;
+      gtag('consent', 'default', {
+        analytics_storage: 'denied',
+        ad_storage: 'denied',
+        ad_user_data: 'denied',
+        ad_personalization: 'denied',
+        wait_for_update: 500
+      });
+      try {
+        var savedConsent = JSON.parse(localStorage.getItem('edinburgh-drive-consent') || 'null');
+        if (savedConsent && savedConsent.analytics) {
+          gtag('consent', 'update', {
+            analytics_storage: 'granted',
+            ad_storage: savedConsent.ads ? 'granted' : 'denied',
+            ad_user_data: savedConsent.ads ? 'granted' : 'denied',
+            ad_personalization: savedConsent.ads ? 'granted' : 'denied'
+          });
+        }
+      } catch (e) {}
+      gtag('js', new Date());
+      gtag('config', 'G-JY2RGR3PDY', { send_page_view: false });
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap"
       rel="stylesheet"
     />
-    <script type="module" crossorigin src="./assets/index-Cb_SGfHT.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DSIuaJ1H.css">
+    <script type="module" crossorigin src="./assets/index-CnJUfCBF.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-giRQloUb.css">
   </head>
   <body class="bg-[#F6F8F7] text-[#142C43] antialiased selection:bg-[#F1B94A]/35 selection:text-[#142C43]">
     <div id="root"></div>
